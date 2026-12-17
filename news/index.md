@@ -2,6 +2,8 @@
 
 ## NEONiso 0.9.0
 
+CRAN release: 2026-11-23
+
 ### Performance
 
 Calibration is 21-25% faster on monthly and site-year runs (one to
